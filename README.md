@@ -24,11 +24,16 @@ I designed the book with accessibility in mind from the start, rather than addin
 - **Short sentences:** simple sentence structure that is easy to follow
 - **Picture support:** illustrations that reinforce the text on each page
 
+## Classroom materials
+
+I used AI to create a teacher pack and a student download to go with the book. Both are available to download at [justlookatmycat.com](https://justlookatmycat.com).
+
 ## My role
 
 - Managed the project from start to finish
 - Wrote the story
 - Made the accessibility and layout decisions
+- Created the teacher pack and student download with AI
 - Published the book on Amazon, where it is available for purchase
 - Run the brand through Just Look at My Cat LLC
 
